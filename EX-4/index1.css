@@ -1,0 +1,46 @@
+.wrapper{
+    max-width: 1220px;
+}
+
+.content{
+    text-align: center;
+    padding: 50px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+.small {
+    display: none;
+}
+
+.big {
+    margin: 0 auto;
+    width: 300px;
+    height: 200px;
+    background-color: yellowgreen;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+
+@media (max-width: 350px){
+    .big {
+    display: none;
+    }
+
+    .small {
+        margin: 0 auto;
+        width: 100px;
+        height: 75px;
+        background-color: red;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 15px;
+    }
+}
